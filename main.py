@@ -1,9 +1,9 @@
 """Report per line how many CSV fields it holds.
 
-The scanner is taken to the letter: a double quote toggles the quoted
-flag wherever it stands, except that a doubled double quote inside
-quotes is one literal quote and leaves the flag on. A comma outside
-quotes ends a field. The count is one more than the outside commas.
+The scanner is taken to the letter, not the CSV library: a double quote
+toggles the quoted flag wherever it stands, a doubled double quote
+inside quotes is one literal quote, and a comma outside quotes ends a
+field. The count is one more than the outside commas.
 """
 
 import os
